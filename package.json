@@ -1,0 +1,33 @@
+{
+  "name": "shopware-scraper-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for extracting Shopware 5 and 6 catalogs, EUR pricing, and plugins via Apify.",
+  "type": "module",
+  "main": "cli.js",
+  "bin": {
+    "shopware-scraper-mcp": "cli.js"
+  },
+  "files": [
+    "cli.js",
+    "lib",
+    "mcp.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "apify",
+    "ai-agents",
+    "shopware",
+    "dach",
+    "ecommerce",
+    "catalog"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jvondev/shopware-scraper-mcp.git"
+  },
+  "homepage": "https://apify.com/jvon/shopware-scraper"
+}
