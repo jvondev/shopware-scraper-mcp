@@ -1,6 +1,6 @@
 # shopware-scraper-mcp
 
-MCP server for extracting Shopware 5 and 6 catalogs, EUR pricing, and plugins via Apify.
+MCP server for Shopware 5 and 6 catalogs, EUR pricing, and plugins via Apify.
 
 - Actor page & pricing: [jvon/shopware-scraper](https://apify.com/jvon/shopware-scraper)
 - Transport: Apify Standby HTTP with async run fallback
